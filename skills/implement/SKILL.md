@@ -15,7 +15,7 @@ description: "Implement one approved Phased Task or a scoped Per-Request change.
   - 목적·범위·제약·성공 기준
   - 예상 수정 대상
   - 승인된 기준 문서와 상태
-  - 기존 diff·검증·미해결 문제
+  - 기존 diff·검증 근거·미해결 문제와 이번 요청에서 정한 검증 방법·외부 호출 허용 범위
   - `~/.codex/skills/implement/references/worker.md`와 적용되는 프로젝트 `AGENTS.md`의 절대 경로
 - 프로젝트 `AGENTS.md`가 없으면 그 사실과 적용 기준을 전달한다.
 - Phased의 확정 결정은 먼저 소유 문서에 반영하고 worker에게 승인된 원본을 전달한다.

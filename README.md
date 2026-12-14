@@ -4,8 +4,8 @@
 
 ## 관리 대상
 
-- `AGENTS.md`: 전역 작업 흐름과 역할·승인 경계
-- `docs/code-comments.md`: Go·Rust 주석 작성·검토 시 적용하는 언어별 형식
+- `AGENTS.md`: 응답과 근거, 주석, 요청 범위, 검증과 외부 호출, 작업 흐름과 역할·승인 경계
+- `docs/code-comments.md`: Go·Rust·C# 주석 형식과 Go 동시성, C# null 처리 및 비동기 호출의 취소 기준
 - `docs/phased-state.md`: Phased 승인 상태와 의미·의존 관계 기반 무효화
 - `agents/*.toml`: analyzer와 verifier 정의
 - `skills/*/`: 사용자 정의 skill과 필요한 참조
@@ -28,6 +28,8 @@
 - 요청 분류·단계 순서·역할과 승인 경계: `~/.codex/AGENTS.md`
 - Phased 승인 상태·무효화·이력: `~/.codex/docs/phased-state.md`
 - 진행 상태 인수인계: `~/.codex/skills/context-save/SKILL.md`
+
+Phased에서는 main이 확정된 요구와 명세를 대조하고, 설계와 Task의 검증 조건이 입력부터 관찰 결과까지 이어지는지 확인한다. 여러 Task가 하나의 완료 조건을 구현하면 마지막 Task 승인 시 전체 동작을 판정한다.
 
 ## 사용자 정의 skill
 
@@ -52,9 +54,9 @@
 
 - `agents/analyzer.toml`: `design.md`와 `implement.md` 후보를 반환하는 읽기 전용 agent
 - `agents/verifier.toml`: 구현의 독립 후보 판정을 반환하는 읽기 전용 agent
-- `skills/implement/references/worker.md`: worker 실행·반환 계약
+- `skills/implement/references/worker.md`: 구현 판단, 회귀 테스트와 검증 결과 인계 기준
 - `skills/implement/references/phased.md`: Phased 구현 진입·Task 선택·문서 처리
-- `skills/verify/references/acceptance.md`: 구현 승인 판정 계약
+- `skills/verify/references/acceptance.md`: 구현 승인 판정, 기존 실패 구분과 검증 근거 재사용 기준
 - `skills/verify/references/phased.md`: Phased 완료 조건 판정·상태 전환
 
 단계별 절차는 해당 skill, agent 실행 성격은 agent TOML에서 정의한다.
