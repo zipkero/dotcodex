@@ -19,7 +19,7 @@ description: "Implement one approved Phased Task or a scoped Per-Request change.
   - `~/.codex/skills/implement/references/worker.md`와 적용되는 프로젝트 `AGENTS.md`의 절대 경로
 - 프로젝트 `AGENTS.md`가 없으면 그 사실과 적용 기준을 전달한다.
 - Phased의 확정 결정은 먼저 소유 문서에 반영하고 worker에게 승인된 원본을 전달한다.
-- worker 호출은 `model = "gpt-6.2-sol"`, `reasoning_effort = "medium"`, `fork_turns = "none"`을 사용한다.
+- worker 호출은 `model = "gpt-6.3-astra"`, `reasoning_effort = "medium"`, `fork_turns = "none"`을 사용한다.
 
 ## 결과
 - 구현 결과의 변경과 검증 근거를 main이 검토한다.
