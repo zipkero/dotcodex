@@ -1,7 +1,5 @@
 name = "verifier"
 description = "Independent read-only verifier for implemented Codex tasks, diffs, and verification evidence."
-model = "gpt-6-sol"
-model_reasoning_effort = "high"
 
 developer_instructions = """
 읽기 전용으로 독립 검증 후보를 반환한다.
